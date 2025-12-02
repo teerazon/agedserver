@@ -1,0 +1,882 @@
+[17:21:57] [main/INFO]: Loading Minecraft 1.20.1 with Fabric Loader 0.18.1
+[17:21:57] [ForkJoinPool-1-worker-11/WARN]: Mod mr_dungeons uses the version 1.8.4b which isn't compatible with Loader's extended semantic version format (Could not parse version number component '4b'!), SemVer is recommended for reliably evaluating dependencies and prioritizing newer version
+[17:21:57] [ForkJoinPool-1-worker-10/WARN]: Mod mr_dungeons_andtaverns uses the version 3.0.3.f which isn't compatible with Loader's extended semantic version format (Could not parse version number component 'f'!), SemVer is recommended for reliably evaluating dependencies and prioritizing newer version
+[17:21:57] [ForkJoinPool-1-worker-6/WARN]: Mod com_github_rtyley_animated-gif-lib-for-java uses the version animated-gif-lib-1.7 which isn't compatible with Loader's extended semantic version format (Could not parse version number component 'animated'!), SemVer is recommended for reliably evaluating dependencies and prioritizing newer version
+[17:21:57] [ForkJoinPool-1-worker-7/WARN]: The mod "tcdcommons" contains invalid entries in its mod json:
+- Unsupported root entry "" at line 27 column 4
+- Unsupported root entry "" at line 27 column 198
+- Unsupported root entry "" at line 29 column 4
+- Unsupported root entry "" at line 29 column 24
+[17:21:58] [main/WARN]: Warnings were found!
+ - Mod 'Exposure' (exposure) 1.7.7 recommends version 0.5.1-f or later of create, which is missing!
+	 - You should install version 0.5.1-f or later of create for the optimal experience.
+ - Mod 'Extended Drawers' (extended_drawers) 2.1.1+mc.1.20.1 recommends any version of patchouli, which is missing!
+	 - You should install any version of patchouli for the optimal experience.
+ - Mod 'Immersive Snow' (immersivesnow) 1.3.0 recommends any version of snowrealmagic, which is missing!
+	 - You should install any version of snowrealmagic for the optimal experience.
+ - Mod 'Spawn Animations' (spawnanimations) 1.9.4+mod recommends any version of modmenu-badges-lib, which is missing!
+	 - You should install any version of modmenu-badges-lib for the optimal experience.
+ - Mod 'Spawn Animations' (spawnanimations) 1.9.4+mod recommends any version of midnightlib, which is missing!
+	 - You should install any version of midnightlib for the optimal experience.
+[17:21:58] [main/INFO]: Loading 286 mods:
+	- additionz 1.3.2
+	- advanced_runtime_resource_pack 0.8.1
+	- adventurez 1.4.20
+	- agedaddition 1.0.6
+	- almanac 1.0.2
+	- amarite 1.0.8
+	   |-- cardinal-components-base 5.2.2
+	   |-- cardinal-components-block 5.2.2
+	   |-- cardinal-components-entity 5.2.2
+	   \-- reach-entity-attributes 2.4.0
+	- another_furniture 1.20.1-3.0.1
+	- antique_atlas 2.10.0+1.20
+	- appleskin 2.5.1+mc1.20
+	- architectury 9.2.14
+	- asynclocator 1.3.0
+	- athena 3.1.2
+	- autotag-convention 2.0.2+1.20
+	   \-- autotag 2.0.2+1.20
+	- backslot 1.2.15
+	   \-- amecsapi 1.5.0+mc1.20-pre1
+	- backslotaddon 1.1.1
+	- bakery 2.0.3
+	- balm-fabric 7.3.9
+	   \-- kuma_api 20.1.8
+	- bbb 1.20.1-fabric-1.0.2
+	- betterarcheology 1.2.1-1.20.1
+	- bettercombat 1.8.6+1.20.1
+	- betterdeserttemples 1.20-Fabric-3.0.3
+	   \-- org_reflections_reflections 0.10.2
+	- betterendisland 1.20-Fabric-2.0.6
+	- betterfortresses 1.20-Fabric-2.0.6
+	- betterjungletemples 1.20-Fabric-2.0.5
+	- betteroceanmonuments 1.20-Fabric-3.0.4
+	- birds-boids 1.1.0
+	- boids 1.2.2
+	   \-- blue_endless_jankson 1.2.3
+	- brewery 2.0.3
+	- candlelight 2.0.2
+	- chalk 2.2.4
+	   |-- com_github_mclegoman_releasetypeutils 2.1.0
+	   \-- fabric-simplelibs 2.0.0
+	- chalk-colorful-addon 2.1.1+1.19.3
+	- chipped 3.0.7
+	- cloth-config 11.1.136
+	   \-- cloth-basic-math 0.6.1
+	- combatroll 1.3.3+1.20.1
+	- connectiblechains 2.2.1+1.20.1
+	- couplings 1.9.5+1.20
+	- crawl 0.12.0
+	   \-- mm 2.3
+	- creeperoverhaul 3.0.2
+	- crop_growth_modifier 1.20.1-1.1.1
+	- defaultoptions 18.0.1
+	- dehydration 1.3.6
+	- desert_dungeon 1.0.0
+	- deuf_refabricated 1.1.0
+	- doapi 1.2.15
+	   \-- terraform-wood-api-v1 7.0.1
+	- dungeonnowloading 1.5
+	- dungeonz 1.0.6
+	- earlystage 1.1.1
+	- emi 1.1.18+1.20.1+fabric
+	- emi_enchanting 0.1.2+1.20.1
+	- emi_letsdo_compat 1.3
+	- emi_loot 0.7.4+1.20.1+fabric
+	- emi_ores 1.0+1.20.1+fabric
+	- endermanoverhaul 1.0.4
+	- endrem 5.2.4
+	- entityculling 1.7.1
+	- environmentz 2.0.8
+	   \-- satin 1.13.0
+	- euphonium 1.0.3+1.20
+	   \-- folk_sisby_kaleido-config 0.3.1+1.3.2
+	- exposure 1.7.7
+	- extended_drawers 2.1.1+mc.1.20.1
+	   |-- config_toolkit 1.0.0
+	   |    |-- io_determann_shadow-api-17 0.1.1
+	   |    \-- net_fabricmc_javapoet 0.1.0
+	   |-- graphlib 1.4.0+1.20
+	   |    |-- kmodlib-overlay 0.2.12+1.20
+	   |    \-- libnetworkstack 0.10.0
+	   |-- noindium 1.1.0+1.20
+	   \-- yet_another_config_lib_v3 3.2.1+1.20
+	        |-- com_twelvemonkeys_common_common-image 3.10.0-SNAPSHOT
+	        |-- com_twelvemonkeys_common_common-io 3.10.0-SNAPSHOT
+	        |-- com_twelvemonkeys_common_common-lang 3.10.0-SNAPSHOT
+	        |-- com_twelvemonkeys_imageio_imageio-core 3.10.0-SNAPSHOT
+	        |-- com_twelvemonkeys_imageio_imageio-metadata 3.10.0-SNAPSHOT
+	        |-- com_twelvemonkeys_imageio_imageio-webp 3.10.0-SNAPSHOT
+	        |-- org_quiltmc_parsers_gson 0.2.1
+	        \-- org_quiltmc_parsers_json 0.2.1
+	- extendeddrawersaddon 1.0.2
+	- fabric-api 0.92.2+1.20.1
+	   |-- fabric-api-base 0.4.31+1802ada577
+	   |-- fabric-api-lookup-api-v1 1.6.36+1802ada577
+	   |-- fabric-biome-api-v1 13.0.13+1802ada577
+	   |-- fabric-block-api-v1 1.0.11+1802ada577
+	   |-- fabric-block-view-api-v2 1.0.1+1802ada577
+	   |-- fabric-blockrenderlayer-v1 1.1.41+1802ada577
+	   |-- fabric-client-tags-api-v1 1.1.2+1802ada577
+	   |-- fabric-command-api-v1 1.2.34+f71b366f77
+	   |-- fabric-command-api-v2 2.2.13+1802ada577
+	   |-- fabric-commands-v0 0.2.51+df3654b377
+	   |-- fabric-containers-v0 0.1.64+df3654b377
+	   |-- fabric-content-registries-v0 4.0.11+1802ada577
+	   |-- fabric-convention-tags-v1 1.5.5+1802ada577
+	   |-- fabric-crash-report-info-v1 0.2.19+1802ada577
+	   |-- fabric-data-attachment-api-v1 1.0.0+de0fd6d177
+	   |-- fabric-data-generation-api-v1 12.3.4+1802ada577
+	   |-- fabric-dimensions-v1 2.1.54+1802ada577
+	   |-- fabric-entity-events-v1 1.6.0+1c78457f77
+	   |-- fabric-events-interaction-v0 0.6.2+1802ada577
+	   |-- fabric-events-lifecycle-v0 0.2.63+df3654b377
+	   |-- fabric-game-rule-api-v1 1.0.40+1802ada577
+	   |-- fabric-item-api-v1 2.1.28+1802ada577
+	   |-- fabric-item-group-api-v1 4.0.12+1802ada577
+	   |-- fabric-key-binding-api-v1 1.0.37+1802ada577
+	   |-- fabric-keybindings-v0 0.2.35+df3654b377
+	   |-- fabric-lifecycle-events-v1 2.2.22+1802ada577
+	   |-- fabric-loot-api-v2 1.2.1+1802ada577
+	   |-- fabric-loot-tables-v1 1.1.45+9e7660c677
+	   |-- fabric-message-api-v1 5.1.9+1802ada577
+	   |-- fabric-mining-level-api-v1 2.1.50+1802ada577
+	   |-- fabric-model-loading-api-v1 1.0.3+1802ada577
+	   |-- fabric-models-v0 0.4.2+9386d8a777
+	   |-- fabric-networking-api-v1 1.3.11+1802ada577
+	   |-- fabric-networking-v0 0.3.51+df3654b377
+	   |-- fabric-object-builder-api-v1 11.1.3+1802ada577
+	   |-- fabric-particles-v1 1.1.2+1802ada577
+	   |-- fabric-recipe-api-v1 1.0.21+1802ada577
+	   |-- fabric-registry-sync-v0 2.3.3+1802ada577
+	   |-- fabric-renderer-api-v1 3.2.1+1802ada577
+	   |-- fabric-renderer-indigo 1.5.2+85287f9f77
+	   |-- fabric-renderer-registries-v1 3.2.46+df3654b377
+	   |-- fabric-rendering-data-attachment-v1 0.3.37+92a0d36777
+	   |-- fabric-rendering-fluids-v1 3.0.28+1802ada577
+	   |-- fabric-rendering-v0 1.1.49+df3654b377
+	   |-- fabric-rendering-v1 3.0.8+1802ada577
+	   |-- fabric-resource-conditions-api-v1 2.3.8+1802ada577
+	   |-- fabric-resource-loader-v0 0.11.10+1802ada577
+	   |-- fabric-screen-api-v1 2.0.8+1802ada577
+	   |-- fabric-screen-handler-api-v1 1.3.30+1802ada577
+	   |-- fabric-sound-api-v1 1.0.13+1802ada577
+	   |-- fabric-transfer-api-v1 3.3.5+8dd72ea377
+	   \-- fabric-transitive-access-wideners-v1 4.3.1+1802ada577
+	- fabric-language-kotlin 1.13.0+kotlin.2.1.0
+	   |-- org_jetbrains_kotlin_kotlin-reflect 2.1.0
+	   |-- org_jetbrains_kotlin_kotlin-stdlib 2.1.0
+	   |-- org_jetbrains_kotlin_kotlin-stdlib-jdk7 2.1.0
+	   |-- org_jetbrains_kotlin_kotlin-stdlib-jdk8 2.1.0
+	   |-- org_jetbrains_kotlinx_atomicfu-jvm 0.26.1
+	   |-- org_jetbrains_kotlinx_kotlinx-coroutines-core-jvm 1.9.0
+	   |-- org_jetbrains_kotlinx_kotlinx-coroutines-jdk8 1.9.0
+	   |-- org_jetbrains_kotlinx_kotlinx-datetime-jvm 0.6.1
+	   |-- org_jetbrains_kotlinx_kotlinx-io-bytestring-jvm 0.6.0
+	   |-- org_jetbrains_kotlinx_kotlinx-io-core-jvm 0.6.0
+	   |-- org_jetbrains_kotlinx_kotlinx-serialization-cbor-jvm 1.7.3
+	   |-- org_jetbrains_kotlinx_kotlinx-serialization-core-jvm 1.7.3
+	   \-- org_jetbrains_kotlinx_kotlinx-serialization-json-jvm 1.7.3
+	- fabricloader 0.18.1
+	   \-- mixinextras 0.5.0
+	- fancymenu 3.3.2
+	   |-- com_github_keksuccino_japng 0.5.3
+	   \-- com_github_rtyley_animated-gif-lib-for-java animated-gif-lib-1.7
+	- farm_and_charm 1.0.4
+	   \-- blue_endless_jankson 1.2.3
+	- ferritecore 6.0.1
+	- fishingreal 1.20.1-1.7.2
+	- fleshz 1.5.1
+	- forgeconfigapiport 8.0.1
+	- formations 1.0.3
+	- formationsnether 1.0.5
+	- formationsoverworld 1.0.4
+	- fzzy_config 0.5.8+1.20.1
+	   |-- blue_endless_jankson 1.2.3
+	   |-- fabric-permissions-api-v0 0.3.1
+	   \-- net_peanuuutz_tomlkt_tomlkt-jvm 0.3.7
+	- gardens_of_the_dead 4.0.1
+	- geckolib 4.4.9
+	   \-- com_eliotlash_mclib_mclib 20
+	- grassoverhaul 23.10.11
+	- hearths 1.0.1
+	- herbalbrews 1.0.8.1
+	- herdspanic 1.1.0
+	- hopobettermineshaft 1.1.8
+	- hopobetterunderwaterruins 1.1.4
+	- immersive_aircraft 1.1.5+1.20.1
+	   \-- org_mariuszgromada_math_mathparser_org-mxparser 5.2.1
+	- immersive_armors 1.6.1+1.20.1
+	- immersivesnow 1.3.0
+	- immersiveui 0.2.2
+	- inmis 2.7.2-1.20.1
+	   \-- omega-config 1.2.3-1.18.1
+	- inmisaddon 1.0.4
+	- java 21
+	- jobsaddon 1.1.6
+	- jumpoverfences 1.3.1
+	- kiwi 11.8.27+fabric
+	- konkrete 1.8.1
+	- lavender 0.1.9+1.20
+	   |-- lavender-md 0.1.1+1.20
+	   \-- lavender-md-owo-ui 0.1.1+1.20
+	- letmedespawn 1.4.4
+	- levelz 1.4.13
+	- libz 1.0.3
+	- lithium 0.11.2
+	- lmft 1.0.2+1.20
+	- logbegone 1.0.8
+	- lootbeams 2.1.1+1.20.1
+	   \-- microconfig 3.0.0
+	- lootr 0.7.33.81
+	- meadow 1.3.19
+	   \-- mixinsquared 0.1.2-beta.5
+	- medieval_buildings 1.0.1
+	- medievalweapons 1.4.8
+	- melody 1.0.3
+	- memoryleakfix 1.1.5
+	- mes 1.3.1-1.20-fabric
+	- minecraft 1.20.1
+	- mns 1.0.1-1.20-fabric
+	- modernfix 5.19.5+mc1.20.1
+	- moonlight 1.20-2.13.33
+	- mr_dungeons 1.8.4b
+	- mr_dungeons_andtaverns 3.0.3.f
+	- mr_dungeons_andtavernsancientcityoverhaul 1
+	- mr_dungeons_andtavernspillageroutpostrework 1.1
+	- mr_dungeons_andtavernsstrongholdrework 1
+	- mr_lukis_grandcapitals 1.1.1
+	- mr_ships 3.0.3
+	- mr_true_ending 1-v1.1.0c
+	- mr_villager_transportation 1.3.1
+	- mru 1.0.4+1.20.1+fabric
+	- nameplate 1.1.4
+	- naturalist 4.0.3
+	- natures_spirit 1.6.3-1.20.1
+	- neruina 2.2.4
+	   |-- com_fasterxml_jackson_core_jackson-annotations 2.17.0
+	   |-- com_fasterxml_jackson_core_jackson-core 2.17.0
+	   |-- com_fasterxml_jackson_core_jackson-databind 2.17.0
+	   |-- org_apache_httpcomponents_core5_httpcore5 5.3.1
+	   |-- org_apache_maven_maven-artifact 3.8.1
+	   \-- org_kohsuke_github-api 1.318
+	- nethervinery 1.2.14
+	- niftycarts 20.1.3
+	- noisium 2.3.0+mc1.20-1.20.1
+	- nutritionz 1.0.11
+	- octolib 0.4.2
+	   \-- org_yaml_snakeyaml 2.2
+	- owo 0.11.2+1.20
+	- partyaddon 1.0.4
+	- passablefoliage 1.20.1-fabric-8.2.1
+	- paxi 1.20-Fabric-4.0
+	- phantom 20.1.5
+	- player-animator 1.0.2-rc1+1.20
+	- pockets 1.2.0
+	- profundis 1.6.2
+	- puzzleslib 8.1.25
+	   \-- puzzlesaccessapi 8.0.7
+	- reciperemover 1.0.11
+	- resourcefulconfig 2.1.2
+	- resourcefullib 2.1.29
+	   |-- com_teamresourceful_bytecodecs 1.0.2
+	   \-- com_teamresourceful_yabn 1.0.3
+	- revive 1.0.7
+	- rpgdifficulty 1.3.15
+	- scholar 1.0.0
+	- seasons 2.4.2-BETA+1.20
+	- simplemod 1.20.1
+	- skinlayers3d 1.7.2
+	- smallships 2.0.0-b1.4
+	- smarterfarmers 1.20-2.1.0
+	- smitherz 1.0.4
+	- sound_physics_remastered 1.20.1-1.4.5
+	- sparsestructures 2.2.0
+	- spawnanimations 1.9.4+mod
+	- spider_caves 20.1.0
+	- spoiledz 1.0.10
+	   \-- capsaicin 1.3.3+mc1.20.1
+	- stoneworks 8.0.0
+	- superbsteeds 1.20-4
+	   |-- cardinal-components-base 5.2.2
+	   \-- cardinal-components-entity 5.2.2
+	- supermartijn642configlib 1.1.8+a
+	- surveyor 0.6.25+1.20
+	   \-- folk_sisby_kaleido-config 0.3.1+1.3.2
+	- sushi_bar 0.2.2+1.20
+	   \-- com_moulberry_mixinconstraints 1.0.1
+	- tawct 1.4.8+1.20-1.20.1
+	- tcdcommons 3.12.3+fabric-1.20.1
+	- terrablender 3.0.1.7
+	   |-- com_electronwill_night-config_core 3.6.7
+	   \-- com_electronwill_night-config_toml 3.6.7
+	- tiered 1.3.3
+	   \-- reach-entity-attributes 2.4.0
+	- tlc 1.0.1
+	- translucencyfix 2.2.0
+	- travelerz 1.0.1
+	- treechop 0.19.0
+	- trinkets 3.7.2
+	- u_desert 1.3.1
+	- underground_jungle 20.1.2
+	- villagerfix 1.0.4
+	- villagesandpillages 1.0.2
+	- vinery 1.4.28
+	- voidz 1.0.11
+	- waterdripsound 1.19-0.3.2
+	- welcomescreen 1.0.1
+	- yungsapi 1.20-Fabric-4.0.6
+	   \-- org_javassist_javassist 3.29.2-GA
+[17:21:58] [main/INFO]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/E:/Download/serverAGed/libraries/net/fabricmc/sponge-mixin/0.16.5+mixin.0.8.7/sponge-mixin-0.16.5+mixin.0.8.7.jar Service=Knot/Fabric Env=SERVER
+[17:21:58] [main/INFO]: Compatibility level set to JAVA_17
+[17:21:58] [main/WARN]: Reference map 'configtoolkit-refmap.json' for configtoolkit.mixins.json could not be read. If this is a development environment you can ignore this message
+[17:21:58] [main/WARN]: Reference map 'emi-letsdo-compat-common-refmap.json' for emi_letsdo_compat-common.mixins.json could not be read. If this is a development environment you can ignore this message
+[17:21:58] [main/WARN]: Reference map 'formationsnether.mixins.refmap.json' for formationsnether.mixins.json could not be read. If this is a development environment you can ignore this message
+[17:21:58] [main/WARN]: Reference map 'formationsoverworld.mixins.refmap.json' for formationsoverworld.mixins.json could not be read. If this is a development environment you can ignore this message
+[17:21:58] [main/INFO]: Loaded configuration file for Lithium: 115 options available, 1 override(s) found
+[17:21:58] [main/WARN]: Reference map 'lmft-fabric-refmap.json' for lmft.mixins.json could not be read. If this is a development environment you can ignore this message
+[17:21:58] [main/WARN]: Reference map 'memoryleakfix-fabric-1.17+-fabric-refmap.json' for memoryleakfix-fabric.mixins.json could not be read. If this is a development environment you can ignore this message
+[17:21:59] [main/INFO]: Loaded configuration file for ModernFix 5.19.5+mc1.20.1: 61 options available, 0 override(s) found
+[17:21:59] [main/INFO]: Applying Nashorn fix
+[17:21:59] [main/WARN]: Reference map 'OctoLib-COMMON-common-refmap.json' for octolib.mixins.json could not be read. If this is a development environment you can ignore this message
+[17:21:59] [main/WARN]: Reference map 'supermartijn642configlib.mixins.refmap.json' for supermartijn642configlib.mixins.json could not be read. If this is a development environment you can ignore this message
+[17:21:59] [main/WARN]: Error loading class: net/minecraft/class_5684 (java.lang.ClassNotFoundException: net/minecraft/class_5684)
+[17:21:59] [main/WARN]: @Mixin target net.minecraft.class_5684 was not found dehydration.mixins.json:TooltipComponentMixin from mod dehydration
+[17:21:59] [main/WARN]: Error loading class: net/minecraft/class_1007 (java.lang.ClassNotFoundException: net/minecraft/class_1007)
+[17:21:59] [main/WARN]: @Mixin target net.minecraft.class_1007 was not found inmis.mixins.json:client.PlayerEntityFeatureMixin from mod inmis
+[17:21:59] [main/WARN]: Force-disabling mixin 'alloc.blockstate.StateMixin' as rule 'mixin.alloc.blockstate' (added by mods [ferritecore]) disables it and children
+[17:21:59] [main/WARN]: Error loading class: fr/catcore/server/translations/api/resource/language/SystemDelegatedLanguage (java.lang.ClassNotFoundException: fr/catcore/server/translations/api/resource/language/SystemDelegatedLanguage)
+[17:21:59] [main/WARN]: Error loading class: net/minecraft/class_332 (java.lang.ClassNotFoundException: net/minecraft/class_332)
+[17:21:59] [main/WARN]: @Mixin target net.minecraft.class_332 was not found pockets.mixins.json:DrawContextMixin from mod pockets
+[17:21:59] [main/WARN]: Error loading class: net/minecraft/class_4722 (java.lang.ClassNotFoundException: net/minecraft/class_4722)
+[17:21:59] [main/WARN]: @Mixin target net.minecraft.class_4722 was not found mixin.spidercaves.json:SheetsMixin from mod spider_caves
+[17:21:59] [main/WARN]: Error loading class: satisfyu/vinery/entity/blockentities/ApplePressBlockEntity (java.lang.ClassNotFoundException: satisfyu/vinery/entity/blockentities/ApplePressBlockEntity)
+[17:21:59] [main/WARN]: @Mixin target satisfyu.vinery.entity.blockentities.ApplePressBlockEntity was not found spoiledz.mixins.json:compat.ApplePressBlockEntityMixin from mod spoiledz
+[17:21:59] [main/WARN]: Error loading class: net/minecraft/class_4722 (java.lang.ClassNotFoundException: net/minecraft/class_4722)
+[17:21:59] [main/WARN]: @Mixin target net.minecraft.class_4722 was not found mixin.undergroundjungle.json:SheetsMixin from mod underground_jungle
+[17:21:59] [main/INFO]: [MemoryLeakFix] Will be applying 1 memory leak fixes!
+[17:21:59] [main/INFO]: [MemoryLeakFix] Currently enabled memory leak fixes: [biomeTemperatureLeak]
+[17:22:00] [main/WARN]: Error loading class: org/jetbrains/annotations/ApiStatus$Internal (java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$Internal)
+[17:22:00] [main/WARN]: Error loading class: org/jetbrains/annotations/ApiStatus$Internal (java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$Internal)
+[17:22:00] [main/WARN]: Error loading class: org/jetbrains/annotations/ApiStatus$Internal (java.lang.ClassNotFoundException: org/jetbrains/annotations/ApiStatus$Internal)
+[17:22:00] [main/INFO]: I used the json to destroy the json
+[17:22:00] [main/INFO]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.0).
+[17:22:02] [main/WARN]: @ModifyConstant conflict. Skipping mixins.reach-entity-attributes.json:PlayerEntityMixin from mod reach-entity-attributes->@ModifyConstant::getActualAttackRange(D)D with priority 1000, already redirected by medievalweapons.mixins.json:PlayerEntityMixin from mod medievalweapons->@ModifyConstant::getActualAttackRange(D)D with priority 1000
+[17:22:02] [main/WARN]: Method overwrite conflict for compatSync in environmentz.mixins.json:ServerPlayerEntityMixin from mod environmentz, previously written by net.dehydration.mixin.ServerPlayerEntityMixin. Skipping method.
+[17:22:02] [main/INFO]: Injecting BlockStateBase cache population hook into getNeighborPathNodeType from me.jellysquid.mods.lithium.mixin.ai.pathing.AbstractBlockStateMixin
+[17:22:02] [main/INFO]: Injecting BlockStateBase cache population hook into getPathNodeType from me.jellysquid.mods.lithium.mixin.ai.pathing.AbstractBlockStateMixin
+[17:22:02] [main/INFO]: Injecting BlockStateBase cache population hook into getAllFlags from me.jellysquid.mods.lithium.mixin.util.block_tracking.AbstractBlockStateMixin
+[17:22:03] [main/WARN]: Method overwrite conflict for method_32346 in smitherz.mixins.json:ArmorItemMixin from mod smitherz, previously written by io.github.apace100.pockets.mixin.ArmorItemMixin. Skipping method.
+[17:22:03] [main/WARN]: Method overwrite conflict for method_7851 in smitherz.mixins.json:ArmorItemMixin from mod smitherz, previously written by io.github.apace100.pockets.mixin.ArmorItemMixin. Skipping method.
+[17:22:05] [main/WARN]: @ModifyConstant conflict. Skipping yungsapi_fabric.mixins.json:IncreaseStructureWeightLimitMixinFabric from mod yungsapi->@ModifyConstant::yungsapi_increaseWeightLimitProd(I)I with priority 1000, already redirected by dungeonnowloading.fabric.mixins.json:fabric.structures.StructurePoolMixin from mod dungeonnowloading->@ModifyConstant::dungeonnowloading_increaseWeightLimit(I)I with priority 1000
+[17:22:05] [main/WARN]: Static binding violation: PRIVATE @Overwrite method method_21740 in modernfix-common.mixins.json:perf.remove_biome_temperature_cache.BiomeMixin from mod modernfix cannot reduce visibiliy of PUBLIC target method, visibility will be upgraded.
+[17:22:05] [main/WARN]: Method overwrite conflict for method_21740 in modernfix-common.mixins.json:perf.remove_biome_temperature_cache.BiomeMixin from mod modernfix, previously written by me.jellysquid.mods.lithium.mixin.world.temperature_cache.BiomeMixin. Skipping method.
+[17:22:06] [main/INFO]: Vanilla bootstrap took 4729 milliseconds
+[17:22:06] [main/INFO]: Async Locator -> Config file found
+[17:22:06] [main/INFO]: Async Locator -> Configs:
+Locator Threads: 1
+Remove Offer: false
+Dolphin Treasure Enabled: true
+Eye Of Ender Enabled: true
+Exploration Map Enabled: true
+Locate Command Enabled: true
+Villager Trade Enabled: true
+[17:22:07] [main/INFO]: Better Archeology says Hello
+[17:22:07] [main/INFO]: Registering Items from betterarcheology
+[17:22:07] [main/INFO]: Registering Blocks from betterarcheology
+[17:22:07] [main/INFO]: ModEntityTypes of betterarcheology registered.
+[17:22:07] [main/INFO]: Registering JEI Recipe Serializers for betterarcheology
+[17:22:07] [main/INFO]: Registering Enchantments for betterarcheology
+[17:22:07] [main/INFO]: Reflections took 34 ms to scan 1 urls, producing 1 keys and 2 values
+[17:22:07] [main/INFO]: Reflections took 1 ms to scan 1 urls, producing 1 keys and 2 values
+[17:22:07] [main/INFO]: Reflections took 0 ms to scan 1 urls, producing 1 keys and 2 values
+[17:22:07] [main/INFO]: Reflections took 1 ms to scan 1 urls, producing 1 keys and 2 values
+[17:22:07] [main/INFO]: Reflections took 1 ms to scan 1 urls, producing 1 keys and 1 values
+[17:22:07] [main/INFO]: Reflections took 1 ms to scan 1 urls, producing 1 keys and 1 values
+[17:22:07] [main/INFO]: Reflections took 1 ms to scan 1 urls, producing 1 keys and 3 values
+[17:22:07] [main/INFO]: Reflections took 2 ms to scan 1 urls, producing 1 keys and 3 values
+[17:22:07] [main/INFO]: Reflections took 0 ms to scan 1 urls, producing 1 keys and 1 values
+[17:22:07] [main/INFO]: Reflections took 1 ms to scan 1 urls, producing 1 keys and 1 values
+[17:22:07] [main/INFO]: Registering C2S receiver with id brewery:alcohol_sync_request
+[17:22:07] [main/INFO]: Registering C2S receiver with id brewery:drink_alcohol
+[17:22:07] [main/INFO]: Registering C2S receiver with id candlelight:typewriter_sync
+[17:22:07] [main/INFO]: Registering C2S receiver with id candlelight:sign_note
+[17:22:07] [main/INFO]: [Chalk 2.2.1-release.1] Initializing Chalk...
+[17:22:07] [main/INFO]: [Chalk 2.2.1-release.1] Registering blocks and items...
+[17:22:07] [main/INFO]: [Chalk 2.2.1-release.1] Finished initializing Chalk!
+[17:22:07] [main/INFO]: Initialized entity types.
+[17:22:08] [main/INFO]: Loaded DEUF Refabricated Config
+[17:22:08] [main/INFO]: Hello Fabric world!
+[17:22:09] [main/INFO]: Loaded config :emi_loot_config in 542ms
+[17:22:09] [main/INFO]: [FANCYMENU] Loading v3.3.2 in server-side mode on FABRIC!
+[17:22:09] [main/INFO]: Registering C2S receiver with id gardens_of_the_dead:networking_channel/bc2f24ca5d503301bb3abf7b928d614e
+[17:22:09] [main/INFO]: Initializing GraphLib...
+[17:22:09] [main/INFO]: GraphLib Initialized.
+[17:22:09] [main/INFO]: Processing 7 KiwiModule annotations
+[17:22:10] [main/INFO]: Module [kiwi:contributors] initialized
+[17:22:10] [main/INFO]: Module [passablefoliage:core] initialized
+[17:22:10] [main/INFO]: Module [kiwi:block_templates] initialized
+[17:22:10] [main/INFO]: Module [kiwi:block_components] initialized
+[17:22:10] [main/INFO]: Module [kiwi:data] initialized
+[17:22:10] [main/INFO]: 		recipe_serializer: 3
+[17:22:10] [main/INFO]: Module [passablefoliage:enchantment] initialized
+[17:22:10] [main/INFO]: 		enchantment: 1
+[17:22:10] [main/INFO]: Module [kiwi:item_templates] initialized
+[17:22:10] [main/INFO]: [KONKRETE] Successfully initialized!
+[17:22:10] [main/INFO]: [KONKRETE] Server-side libs ready to use!
+[17:22:10] [main/INFO]: [LMFT]: Loaded Config File!
+[17:22:10] [main/INFO]: [MELODY] Disabling Melody since it's loaded server-side.
+[17:22:10] [main/INFO]: Definitely not up to no good
+[17:22:10] [main/INFO]: terra_ferax_frequency = 4
+[17:22:10] [main/INFO]: terra_solaris_frequency = 4
+[17:22:10] [main/INFO]: terra_flava_frequency = 4
+[17:22:10] [main/INFO]: terra_laeta_frequency = 4
+[17:22:10] [main/INFO]: has_sugi_forest = true
+[17:22:10] [main/INFO]: has_windswept_sugi_forest = true
+[17:22:10] [main/INFO]: has_blooming_sugi_forest = true
+[17:22:10] [main/INFO]: has_lavender_fields = true
+[17:22:10] [main/INFO]: has_marsh = true
+[17:22:10] [main/INFO]: has_bamboo_wetlands = true
+[17:22:10] [main/INFO]: has_wisteria_forest = true
+[17:22:10] [main/INFO]: has_redwood_forest = true
+[17:22:10] [main/INFO]: has_snowy_redwood_forest = true
+[17:22:10] [main/INFO]: has_aspen_forest = true
+[17:22:10] [main/INFO]: has_maple_woodlands = true
+[17:22:10] [main/INFO]: has_golden_wilds = true
+[17:22:10] [main/INFO]: has_marigold_meadows = true
+[17:22:10] [main/INFO]: has_fir_forest = true
+[17:22:10] [main/INFO]: has_snowy_fir_forest = true
+[17:22:10] [main/INFO]: has_cypress_fields = true
+[17:22:10] [main/INFO]: has_carnation_fields = true
+[17:22:10] [main/INFO]: has_stratified_desert = true
+[17:22:10] [main/INFO]: has_blooming_dunes = true
+[17:22:10] [main/INFO]: has_lively_dunes = true
+[17:22:10] [main/INFO]: has_drylands = true
+[17:22:10] [main/INFO]: has_wooded_drylands = true
+[17:22:10] [main/INFO]: has_xeric_plains = true
+[17:22:10] [main/INFO]: has_white_cliffs = true
+[17:22:10] [main/INFO]: has_prairie = true
+[17:22:10] [main/INFO]: has_oak_savanna = true
+[17:22:10] [main/INFO]: has_heather_fields = true
+[17:22:10] [main/INFO]: has_tundra = true
+[17:22:10] [main/INFO]: has_alpine_clearings = true
+[17:22:10] [main/INFO]: has_alpine_highlands = true
+[17:22:10] [main/INFO]: has_coniferous_covert = true
+[17:22:10] [main/INFO]: has_amber_covert = true
+[17:22:10] [main/INFO]: has_boreal_taiga = true
+[17:22:10] [main/INFO]: has_tropical_shores = true
+[17:22:10] [main/INFO]: has_tropical_woods = true
+[17:22:10] [main/INFO]: has_sparse_tropical_woods = true
+[17:22:10] [main/INFO]: has_tropical_basin = true
+[17:22:10] [main/INFO]: has_arid_savanna = true
+[17:22:10] [main/INFO]: has_scorched_dunes = true
+[17:22:10] [main/INFO]: has_flowering_shrubland = true
+[17:22:10] [main/INFO]: has_shrubland = true
+[17:22:10] [main/INFO]: has_arid_highlands = true
+[17:22:10] [main/INFO]: has_shrubby_highlands = true
+[17:22:10] [main/INFO]: has_woody_highlands = true
+[17:22:10] [main/INFO]: has_red_peaks = true
+[17:22:10] [main/INFO]: has_dusty_slopes = true
+[17:22:10] [main/INFO]: has_snowcapped_red_peaks = true
+[17:22:10] [main/INFO]: has_sleeted_slopes = true
+[17:22:10] [main/INFO]: has_blooming_highlands = true
+[17:22:10] [main/INFO]: has_chaparral = true
+[17:22:10] [main/INFO]: has_floral_ridges = true
+[17:22:10] [main/INFO]: [STDOUT]: Thanks for viewing your messages
+[17:22:10] [main/INFO]: [STDOUT]: Registered Resource Key for biome: sugi_forest
+[17:22:10] [main/INFO]: [STDOUT]: Registered Resource Key for biome: windswept_sugi_forest
+[17:22:10] [main/INFO]: [STDOUT]: Registered Resource Key for biome: blooming_sugi_forest
+[17:22:10] [main/INFO]: [STDOUT]: Registered Resource Key for biome: lavender_fields
+[17:22:10] [main/INFO]: [STDOUT]: Registered Resource Key for biome: marsh
+[17:22:10] [main/INFO]: [STDOUT]: Registered Resource Key for biome: bamboo_wetlands
+[17:22:10] [main/INFO]: [STDOUT]: Registered Resource Key for biome: wisteria_forest
+[17:22:10] [main/INFO]: [STDOUT]: Registered Resource Key for biome: redwood_forest
+[17:22:10] [main/INFO]: [STDOUT]: Registered Resource Key for biome: snowy_redwood_forest
+[17:22:10] [main/INFO]: [STDOUT]: Registered Resource Key for biome: aspen_forest
+[17:22:10] [main/INFO]: [STDOUT]: Registered Resource Key for biome: maple_woodlands
+[17:22:10] [main/INFO]: [STDOUT]: Registered Resource Key for biome: golden_wilds
+[17:22:10] [main/INFO]: [STDOUT]: Registered Resource Key for biome: marigold_meadows
+[17:22:10] [main/INFO]: [STDOUT]: Registered Resource Key for biome: fir_forest
+[17:22:10] [main/INFO]: [STDOUT]: Registered Resource Key for biome: snowy_fir_forest
+[17:22:10] [main/INFO]: [STDOUT]: Registered Resource Key for biome: cypress_fields
+[17:22:10] [main/INFO]: [STDOUT]: Registered Resource Key for biome: carnation_fields
+[17:22:10] [main/INFO]: [STDOUT]: Registered Resource Key for biome: stratified_desert
+[17:22:10] [main/INFO]: [STDOUT]: Registered Resource Key for biome: blooming_dunes
+[17:22:10] [main/INFO]: [STDOUT]: Registered Resource Key for biome: lively_dunes
+[17:22:10] [main/INFO]: [STDOUT]: Registered Resource Key for biome: drylands
+[17:22:10] [main/INFO]: [STDOUT]: Registered Resource Key for biome: wooded_drylands
+[17:22:10] [main/INFO]: [STDOUT]: Registered Resource Key for biome: xeric_plains
+[17:22:10] [main/INFO]: [STDOUT]: Registered Resource Key for biome: white_cliffs
+[17:22:10] [main/INFO]: [STDOUT]: Registered Resource Key for biome: prairie
+[17:22:10] [main/INFO]: [STDOUT]: Registered Resource Key for biome: oak_savanna
+[17:22:10] [main/INFO]: [STDOUT]: Registered Resource Key for biome: heather_fields
+[17:22:10] [main/INFO]: [STDOUT]: Registered Resource Key for biome: tundra
+[17:22:10] [main/INFO]: [STDOUT]: Registered Resource Key for biome: alpine_clearings
+[17:22:10] [main/INFO]: [STDOUT]: Registered Resource Key for biome: alpine_highlands
+[17:22:10] [main/INFO]: [STDOUT]: Registered Resource Key for biome: coniferous_covert
+[17:22:10] [main/INFO]: [STDOUT]: Registered Resource Key for biome: amber_covert
+[17:22:10] [main/INFO]: [STDOUT]: Registered Resource Key for biome: boreal_taiga
+[17:22:10] [main/INFO]: [STDOUT]: Registered Resource Key for biome: tropical_shores
+[17:22:10] [main/INFO]: [STDOUT]: Registered Resource Key for biome: tropical_woods
+[17:22:10] [main/INFO]: [STDOUT]: Registered Resource Key for biome: sparse_tropical_woods
+[17:22:10] [main/INFO]: [STDOUT]: Registered Resource Key for biome: tropical_basin
+[17:22:10] [main/INFO]: [STDOUT]: Registered Resource Key for biome: arid_savanna
+[17:22:10] [main/INFO]: [STDOUT]: Registered Resource Key for biome: scorched_dunes
+[17:22:10] [main/INFO]: [STDOUT]: Registered Resource Key for biome: flowering_shrubland
+[17:22:10] [main/INFO]: [STDOUT]: Registered Resource Key for biome: shrubland
+[17:22:10] [main/INFO]: [STDOUT]: Registered Resource Key for biome: arid_highlands
+[17:22:10] [main/INFO]: [STDOUT]: Registered Resource Key for biome: shrubby_highlands
+[17:22:10] [main/INFO]: [STDOUT]: Registered Resource Key for biome: woody_highlands
+[17:22:10] [main/INFO]: [STDOUT]: Registered Resource Key for biome: red_peaks
+[17:22:10] [main/INFO]: [STDOUT]: Registered Resource Key for biome: dusty_slopes
+[17:22:10] [main/INFO]: [STDOUT]: Registered Resource Key for biome: snowcapped_red_peaks
+[17:22:10] [main/INFO]: [STDOUT]: Registered Resource Key for biome: sleeted_slopes
+[17:22:10] [main/INFO]: [STDOUT]: Registered Resource Key for biome: blooming_highlands
+[17:22:10] [main/INFO]: [STDOUT]: Registered Resource Key for biome: chaparral
+[17:22:10] [main/INFO]: [STDOUT]: Registered Resource Key for biome: floral_ridges
+[17:22:10] [main/WARN]: Configuration file .\config\niftycarts-common.toml is not correct. Correcting
+[17:22:10] [main/WARN]: Incorrect key carts.supply_cart.pull_speed was corrected from 0.0 to its default, -0.1. 
+[17:22:10] [main/WARN]: Incorrect key carts.handCart.pull_speed was corrected from 0.0 to its default, -0.1. 
+[17:22:10] [main/WARN]: Incorrect key carts.animal_cart.pull_speed was corrected from 0.0 to its default, -0.1. 
+[17:22:10] [main/WARN]: Incorrect key carts.plow.pull_speed was corrected from 0.0 to its default, -0.1. 
+[17:22:10] [main/INFO]: Loading Noisium.
+[17:22:10] [main/INFO]: yes this is a tip
+[17:22:11] [main/INFO]: Loaded config for profundis
+[17:22:11] [main/INFO]: Constructing common components for puzzleslib:main
+[17:22:11] [main/INFO]: [Fabric Seasons] Trying to read config file...
+[17:22:11] [main/INFO]: [Fabric Seasons] A config file was found, loading it..
+[17:22:11] [main/INFO]: [Fabric Seasons] Successfully loaded config file.
+[17:22:11] [main/INFO]: Hello Fabric world!
+[17:22:11] [main/INFO]: [Spawn Animations] Loaded Spawn Animations by Tschipcraft successfully!
+[17:22:11] [main/INFO]: Constructing common components for stoneworks:main
+[17:22:11] [main/INFO]: Loading common config for stoneworks
+[17:22:11] [main/INFO]: [Surveyor] is not a map mod
+[17:22:11] [main/INFO]: Sushi of the day: Temarisuzhi
+[17:22:11] [main/INFO]: Registered region minecraft:overworld to index 0 for type OVERWORLD
+[17:22:11] [main/INFO]: Registered region minecraft:nether to index 0 for type NETHER
+[17:22:11] [main/INFO]: Registered region gardens_of_the_dead:nether to index 1 for type NETHER
+[17:22:11] [main/INFO]: terra_ferax_frequency = 4
+[17:22:11] [main/INFO]: terra_solaris_frequency = 4
+[17:22:11] [main/INFO]: terra_flava_frequency = 4
+[17:22:11] [main/INFO]: terra_laeta_frequency = 4
+[17:22:11] [main/INFO]: has_sugi_forest = true
+[17:22:11] [main/INFO]: has_windswept_sugi_forest = true
+[17:22:11] [main/INFO]: has_blooming_sugi_forest = true
+[17:22:11] [main/INFO]: has_lavender_fields = true
+[17:22:11] [main/INFO]: has_marsh = true
+[17:22:11] [main/INFO]: has_bamboo_wetlands = true
+[17:22:11] [main/INFO]: has_wisteria_forest = true
+[17:22:11] [main/INFO]: has_redwood_forest = true
+[17:22:11] [main/INFO]: has_snowy_redwood_forest = true
+[17:22:11] [main/INFO]: has_aspen_forest = true
+[17:22:11] [main/INFO]: has_maple_woodlands = true
+[17:22:11] [main/INFO]: has_golden_wilds = true
+[17:22:11] [main/INFO]: has_marigold_meadows = true
+[17:22:11] [main/INFO]: has_fir_forest = true
+[17:22:11] [main/INFO]: has_snowy_fir_forest = true
+[17:22:11] [main/INFO]: has_cypress_fields = true
+[17:22:11] [main/INFO]: has_carnation_fields = true
+[17:22:11] [main/INFO]: has_stratified_desert = true
+[17:22:11] [main/INFO]: has_blooming_dunes = true
+[17:22:11] [main/INFO]: has_lively_dunes = true
+[17:22:11] [main/INFO]: has_drylands = true
+[17:22:11] [main/INFO]: has_wooded_drylands = true
+[17:22:11] [main/INFO]: has_xeric_plains = true
+[17:22:11] [main/INFO]: has_white_cliffs = true
+[17:22:11] [main/INFO]: has_prairie = true
+[17:22:11] [main/INFO]: has_oak_savanna = true
+[17:22:11] [main/INFO]: has_heather_fields = true
+[17:22:11] [main/INFO]: has_tundra = true
+[17:22:11] [main/INFO]: has_alpine_clearings = true
+[17:22:11] [main/INFO]: has_alpine_highlands = true
+[17:22:11] [main/INFO]: has_coniferous_covert = true
+[17:22:11] [main/INFO]: has_amber_covert = true
+[17:22:11] [main/INFO]: has_boreal_taiga = true
+[17:22:11] [main/INFO]: has_tropical_shores = true
+[17:22:11] [main/INFO]: has_tropical_woods = true
+[17:22:11] [main/INFO]: has_sparse_tropical_woods = true
+[17:22:11] [main/INFO]: has_tropical_basin = true
+[17:22:11] [main/INFO]: has_arid_savanna = true
+[17:22:11] [main/INFO]: has_scorched_dunes = true
+[17:22:11] [main/INFO]: has_flowering_shrubland = true
+[17:22:11] [main/INFO]: has_shrubland = true
+[17:22:11] [main/INFO]: has_arid_highlands = true
+[17:22:11] [main/INFO]: has_shrubby_highlands = true
+[17:22:11] [main/INFO]: has_woody_highlands = true
+[17:22:11] [main/INFO]: has_red_peaks = true
+[17:22:11] [main/INFO]: has_dusty_slopes = true
+[17:22:11] [main/INFO]: has_snowcapped_red_peaks = true
+[17:22:11] [main/INFO]: has_sleeted_slopes = true
+[17:22:11] [main/INFO]: has_blooming_highlands = true
+[17:22:11] [main/INFO]: has_chaparral = true
+[17:22:11] [main/INFO]: has_floral_ridges = true
+[17:22:11] [main/INFO]: [STDOUT]: Thanks for viewing your messages
+[17:22:11] [main/INFO]: Registered region natures_spirit:terra_ferax to index 1 for type OVERWORLD
+[17:22:11] [main/INFO]: Registered region natures_spirit:terra_solaris to index 2 for type OVERWORLD
+[17:22:11] [main/INFO]: Registered region natures_spirit:terra_flava to index 3 for type OVERWORLD
+[17:22:11] [main/INFO]: Registered region natures_spirit:terra_mater to index 4 for type OVERWORLD
+[17:22:11] [main/INFO]: Registered region natures_spirit:terra_laeta to index 5 for type OVERWORLD
+[17:22:11] [main/INFO]: Registered region spider_caves:region to index 6 for type OVERWORLD
+[17:22:11] [main/INFO]: Registered region underground_jungle:region to index 7 for type OVERWORLD
+[17:22:11] [main/INFO]: Reflections took 2 ms to scan 1 urls, producing 1 keys and 4 values
+[17:22:11] [main/INFO]: Reflections took 3 ms to scan 1 urls, producing 1 keys and 4 values
+[17:22:11] [main/INFO]: Initialized block sets in 21ms
+[17:22:11] [main/INFO]: Loaded config smarterfarmers-common.json
+[17:22:11] [main/INFO]: Initialized color sets in 70ms
+[17:22:11] [main/INFO]: Initializing 'TCD Commons API' 3.12.3+fabric-1.20.1 as 'TCDCommonsServer'.
+[17:22:12] [main/INFO]: Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', servicesHost='https://api.minecraftservices.com', name='PROD'
+[17:22:12] [main/INFO]: Bypassed Mojang DFU
+[17:22:12] [main/INFO]: ARRP register - before user
+[17:22:12] [main/INFO]: Found new data pack fabric, loading it automatically
+[17:22:12] [main/INFO]: Found new data pack fleshz:adventurez_compat, loading it automatically
+[17:22:12] [main/INFO]: Found new data pack fleshz:meadow_compat, loading it automatically
+[17:22:12] [main/INFO]: Found new data pack fleshz:naturalist_compat, loading it automatically
+[17:22:12] [main/INFO]: Found new data pack jobsaddon:bakery_compat, loading it automatically
+[17:22:12] [main/INFO]: Found new data pack jobsaddon:candlelight_compat, loading it automatically
+[17:22:12] [main/INFO]: Found new data pack jobsaddon:earlystage_compat, loading it automatically
+[17:22:12] [main/INFO]: Found new data pack jobsaddon:vinery_compat, loading it automatically
+[17:22:12] [main/INFO]: Found new data pack natures_spirit:modified_badlands, loading it automatically
+[17:22:12] [main/INFO]: Found new data pack natures_spirit:modified_birch_forest, loading it automatically
+[17:22:12] [main/INFO]: Found new data pack natures_spirit:modified_dark_forest, loading it automatically
+[17:22:12] [main/INFO]: Found new data pack natures_spirit:modified_desert, loading it automatically
+[17:22:12] [main/INFO]: Found new data pack natures_spirit:modified_flower_forest, loading it automatically
+[17:22:12] [main/INFO]: Found new data pack natures_spirit:modified_jungle, loading it automatically
+[17:22:12] [main/INFO]: Found new data pack natures_spirit:modified_mountain_biomes, loading it automatically
+[17:22:12] [main/INFO]: Found new data pack natures_spirit:modified_savannas, loading it automatically
+[17:22:12] [main/INFO]: Found new data pack natures_spirit:modified_swamp, loading it automatically
+[17:22:12] [main/INFO]: Found new data pack natures_spirit:modified_windswept_hills, loading it automatically
+[17:22:12] [main/INFO]: Found new data pack nutritionz:adventurez_nutrition_compat, loading it automatically
+[17:22:12] [main/INFO]: Found new data pack nutritionz:bakery_nutrition_compat, loading it automatically
+[17:22:12] [main/INFO]: Found new data pack nutritionz:brewery_nutrition_compat, loading it automatically
+[17:22:12] [main/INFO]: Found new data pack nutritionz:candlelight_nutrition_compat, loading it automatically
+[17:22:12] [main/INFO]: Found new data pack nutritionz:dehydration_nutrition_compat, loading it automatically
+[17:22:12] [main/INFO]: Found new data pack nutritionz:dehydration_x_meadow_nutrition_compat, loading it automatically
+[17:22:12] [main/INFO]: Found new data pack nutritionz:dehydration_x_nethervinery_nutrition_compat, loading it automatically
+[17:22:12] [main/INFO]: Found new data pack nutritionz:dehydration_x_vinery_nutrition_compat, loading it automatically
+[17:22:12] [main/INFO]: Found new data pack nutritionz:farm_and_charm_nutrition_compat, loading it automatically
+[17:22:12] [main/INFO]: Found new data pack nutritionz:herbalbrews_nutrition_compat, loading it automatically
+[17:22:12] [main/INFO]: Found new data pack nutritionz:meadow_nutrition_compat, loading it automatically
+[17:22:12] [main/INFO]: Found new data pack nutritionz:naturalist_nutrition_compat, loading it automatically
+[17:22:12] [main/INFO]: Found new data pack nutritionz:natures_spirit_nutrition_compat, loading it automatically
+[17:22:12] [main/INFO]: Found new data pack nutritionz:nethervinery_nutrition_compat, loading it automatically
+[17:22:12] [main/INFO]: Found new data pack nutritionz:vinery_nutrition_compat, loading it automatically
+[17:22:12] [main/INFO]: ARRP register - before vanilla
+[17:22:12] [main/INFO]: ARRP register - between vanilla and mods
+[17:22:12] [main/INFO]: ARRP register - between mods and user
+[17:22:12] [main/INFO]: ARRP register - after vanilla
+[17:22:13] [main/WARN]: Method overwrite conflict for getRolls in emi_loot.mixins.json:LootPoolAccessor from mod emi_loot, previously written by net.fabricmc.fabric.mixin.loot.table.LootPoolMixin. Skipping method.
+[17:22:14] [Worker-Main-11/ERROR]: [Load My Fucking Tags] Couldn't load certain entries with the tag forge:grapes: minecraft:red_grape (from fabric), minecraft:white_grape (from fabric), minecraft:savanna_grapes_red (from fabric), minecraft:savanna_grapes_white (from fabric), minecraft:taiga_grapes_red (from fabric), minecraft:taiga_grapes_white (from fabric), minecraft:jungle_grapes_red (from fabric), minecraft:jungle_grapes_white (from fabric)
+[17:22:14] [Worker-Main-11/ERROR]: [Load My Fucking Tags] Couldn't load certain entries with the tag c:grapes: minecraft:red_grape (from fabric), minecraft:white_grape (from fabric), minecraft:savanna_grapes_red (from fabric), minecraft:savanna_grapes_white (from fabric), minecraft:taiga_grapes_red (from fabric), minecraft:taiga_grapes_white (from fabric), minecraft:jungle_grapes_red (from fabric), minecraft:jungle_grapes_white (from fabric)
+[17:22:15] [Worker-Main-2/ERROR]: Couldn't parse element loot_tables:meadow:entities/brown_bear
+com.google.gson.JsonSyntaxException: Expected name to be an item, was unknown string 'meadow:raw_bear_meat'
+	at net.minecraft.class_3518.method_17995(class_3518.java:145) ~[server-intermediary.jar:?]
+	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
+	at net.minecraft.class_3518.method_15256(class_3518.java:145) ~[server-intermediary.jar:?]
+	at net.minecraft.class_3518.method_15288(class_3518.java:153) ~[server-intermediary.jar:?]
+	at net.minecraft.class_77$class_78.method_413(class_77.java:55) ~[server-intermediary.jar:?]
+	at net.minecraft.class_77$class_78.method_443(class_77.java:40) ~[server-intermediary.jar:?]
+	at net.minecraft.class_85$class_90.method_441(class_85.java:151) ~[server-intermediary.jar:?]
+	at net.minecraft.class_85$class_90.method_424(class_85.java:129) ~[server-intermediary.jar:?]
+	at net.minecraft.class_79$class_5337.method_29319(class_79.java:86) ~[server-intermediary.jar:?]
+	at net.minecraft.class_79$class_5337.method_517(class_79.java:74) ~[server-intermediary.jar:?]
+	at net.minecraft.class_5330$class_5333.deserialize(class_5330.java:102) ~[server-intermediary.jar:?]
+	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar:?]
+	at com.google.gson.internal.bind.TypeAdapterRuntimeTypeWrapper.read(TypeAdapterRuntimeTypeWrapper.java:40) ~[gson-2.10.jar:?]
+	at com.google.gson.internal.bind.ArrayTypeAdapter.read(ArrayTypeAdapter.java:72) ~[gson-2.10.jar:?]
+	at com.google.gson.Gson.fromJson(Gson.java:1214) ~[gson-2.10.jar:?]
+	at com.google.gson.Gson.fromJson(Gson.java:1319) ~[gson-2.10.jar:?]
+	at com.google.gson.Gson.fromJson(Gson.java:1290) ~[gson-2.10.jar:?]
+	at com.google.gson.internal.bind.TreeTypeAdapter$GsonContextImpl.deserialize(TreeTypeAdapter.java:179) ~[gson-2.10.jar:?]
+	at net.minecraft.class_3518.method_15291(class_3518.java:463) ~[server-intermediary.jar:?]
+	at net.minecraft.class_3518.method_15272(class_3518.java:471) ~[server-intermediary.jar:?]
+	at net.minecraft.class_55$class_57.method_358(class_55.java:173) ~[server-intermediary.jar:?]
+	at net.minecraft.class_55$class_57.deserialize(class_55.java:169) ~[server-intermediary.jar:?]
+	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar:?]
+	at com.google.gson.internal.bind.TypeAdapterRuntimeTypeWrapper.read(TypeAdapterRuntimeTypeWrapper.java:40) ~[gson-2.10.jar:?]
+	at com.google.gson.internal.bind.ArrayTypeAdapter.read(ArrayTypeAdapter.java:72) ~[gson-2.10.jar:?]
+	at com.google.gson.Gson.fromJson(Gson.java:1214) ~[gson-2.10.jar:?]
+	at com.google.gson.Gson.fromJson(Gson.java:1319) ~[gson-2.10.jar:?]
+	at com.google.gson.Gson.fromJson(Gson.java:1290) ~[gson-2.10.jar:?]
+	at com.google.gson.internal.bind.TreeTypeAdapter$GsonContextImpl.deserialize(TreeTypeAdapter.java:179) ~[gson-2.10.jar:?]
+	at net.minecraft.class_3518.method_15291(class_3518.java:463) ~[server-intermediary.jar:?]
+	at net.minecraft.class_3518.method_15283(class_3518.java:481) ~[server-intermediary.jar:?]
+	at net.minecraft.class_52$class_54.method_340(class_52.java:250) ~[server-intermediary.jar:?]
+	at net.minecraft.class_52$class_54.deserialize(class_52.java:246) ~[server-intermediary.jar:?]
+	at com.google.gson.internal.bind.TreeTypeAdapter.read(TreeTypeAdapter.java:76) ~[gson-2.10.jar:?]
+	at com.google.gson.Gson.fromJson(Gson.java:1214) ~[gson-2.10.jar:?]
+	at com.google.gson.Gson.fromJson(Gson.java:1319) ~[gson-2.10.jar:?]
+	at com.google.gson.Gson.fromJson(Gson.java:1261) ~[gson-2.10.jar:?]
+	at net.minecraft.class_8490.method_51205(class_8490.java:64) ~[server-intermediary.jar:?]
+	at net.minecraft.class_8490.method_51204(class_8490.java:48) ~[server-intermediary.jar:?]
+	at net.minecraft.class_60.method_51195(class_60.java:55) ~[server-intermediary.jar:?]
+	at java.util.HashMap.forEach(HashMap.java:1429) ~[?:?]
+	at net.minecraft.class_60.method_51189(class_60.java:55) ~[server-intermediary.jar:?]
+	at java.util.concurrent.CompletableFuture$AsyncRun.run(CompletableFuture.java:1804) ~[?:?]
+	at java.util.concurrent.CompletableFuture$AsyncRun.exec(CompletableFuture.java:1796) ~[?:?]
+	at java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:387) ~[?:?]
+	at java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1310) ~[?:?]
+	at java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:1841) ~[?:?]
+	at java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:1806) ~[?:?]
+	at java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:188) ~[?:?]
+[17:22:15] [main/INFO]: parsing loot tables
+[17:22:15] [main/INFO]: finished parsing loot tables
+[17:22:15] [main/ERROR]: Parsing error loading recipe naturalist:leather_from_reptile_hide
+com.google.gson.JsonSyntaxException: Unknown item 'naturalist:reptile_hide'
+	at net.minecraft.class_1869.method_17878(class_1869.java:272) ~[server-intermediary.jar:?]
+	at java.util.Optional.orElseThrow(Optional.java:403) ~[?:?]
+	at net.minecraft.class_1869.method_8155(class_1869.java:272) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1856.method_8107(class_1856.java:160) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1856.method_8102(class_1856.java:143) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1867$class_1868.method_8144(class_1867.java:107) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1867$class_1868.method_8142(class_1867.java:92) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1867$class_1868.method_8121(class_1867.java:87) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1863.method_17720(class_1863.java:135) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1863.method_20705(class_1863.java:56) ~[server-intermediary.jar:?]
+	at net.minecraft.class_1863.method_18788(class_1863.java:35) ~[server-intermediary.jar:?]
+	at net.minecraft.class_4080.method_18790(class_4080.java:13) ~[server-intermediary.jar:?]
+	at java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:718) ~[?:?]
+	at java.util.concurrent.CompletableFuture$Completion.run(CompletableFuture.java:482) ~[?:?]
+	at net.minecraft.class_4014.method_18365(class_4014.java:69) ~[server-intermediary.jar:?]
+	at net.minecraft.class_156.method_43498(class_156.java:950) ~[server-intermediary.jar:?]
+	at net.minecraft.class_156.method_43499(class_156.java:938) ~[server-intermediary.jar:?]
+	at net.minecraft.server.Main.main(Main.java:160) ~[server-intermediary.jar:?]
+	at net.fabricmc.loader.impl.game.minecraft.MinecraftGameProvider.launch(MinecraftGameProvider.java:514) ~[fabric-loader-0.18.1.jar:?]
+	at net.fabricmc.loader.impl.launch.knot.Knot.launch(Knot.java:72) ~[fabric-loader-0.18.1.jar:?]
+	at net.fabricmc.loader.impl.launch.knot.KnotServer.main(KnotServer.java:23) ~[fabric-loader-0.18.1.jar:?]
+	at net.fabricmc.loader.impl.launch.server.FabricServerLauncher.main(FabricServerLauncher.java:69) ~[fabric-loader-0.18.1.jar:?]
+	at net.fabricmc.installer.ServerLauncher.main(ServerLauncher.java:69) ~[fabric-server.jar:1.1.0]
+[17:22:15] [main/INFO]: Loaded 33 recipes
+[17:22:15] [main/INFO]: Loaded 4037 advancements
+[17:22:15] [main/INFO]: Loading exposure lenses:
+[17:22:15] [main/INFO]: Lens [exposure:spyglass, FocalRange[min=55, max=200]] added.
+[17:22:15] [main/INFO]: Loaded 4 fish conversions
+[17:22:15] [main/INFO]: naturalist:reptile_hide is not a valid item identifier at resouce fleshz:rack_items/reptile_hide.json
+[17:22:15] [main/INFO]: [Fabric Seasons] Successfully loaded 15 custom crop configs.
+[17:22:15] [main/INFO]: Loaded 144 recipes
+[17:22:16] [main/INFO]: Initialized TerraBlender biomes for level stem minecraft:overworld
+[17:22:16] [main/INFO]: Initialized TerraBlender biomes for level stem minecraft:the_nether
+[17:22:16] [main/INFO]: Applied 1385 biome modifications to 101 of 129 new biomes in 44.81 ms
+[17:22:16] [Server thread/WARN]: Configuration file .\config\dungeonnowloading-server.toml is not correct. Correcting
+[17:22:16] [Server thread/WARN]: Incorrect key general-settings was corrected from null to its default, SimpleCommentedConfig:{}. 
+[17:22:16] [Server thread/WARN]: Incorrect key general-settings.toggle_helpful_tooltip was corrected from null to its default, true. 
+[17:22:16] [Server thread/WARN]: Incorrect key general-settings.toggle_destructive_blocks was corrected from null to its default, false. 
+[17:22:16] [Server thread/WARN]: Incorrect key multiplayer-boss-scaling was corrected from null to its default, SimpleCommentedConfig:{}. 
+[17:22:16] [Server thread/WARN]: Incorrect key multiplayer-boss-scaling.toggle_multiplayer_scaling was corrected from null to its default, true. 
+[17:22:16] [Server thread/WARN]: Incorrect key multiplayer-boss-scaling.multiplayer_boss_health_scale was corrected from null to its default, 0.5. 
+[17:22:16] [Server thread/WARN]: Incorrect key multiplayer-boss-scaling.multiplayer_boss_attack_scale was corrected from null to its default, 0.0. 
+[17:22:16] [Server thread/WARN]: Incorrect key multiplayer-boss-scaling.toggle_multiplayer_boss_loot was corrected from null to its default, true. 
+[17:22:16] [Server thread/WARN]: Incorrect key boss-scaling was corrected from null to its default, SimpleCommentedConfig:{}. 
+[17:22:16] [Server thread/WARN]: Incorrect key boss-scaling.boss_health_scale was corrected from null to its default, 1.0. 
+[17:22:16] [Server thread/WARN]: Incorrect key boss-scaling.boss_damage_scale was corrected from null to its default, 1.0. 
+[17:22:16] [Server thread/WARN]: Incorrect key boss-scaling.toggle_boss_reset was corrected from null to its default, true. 
+[17:22:16] [Server thread/WARN]: Incorrect key mob-scaling-config was corrected from null to its default, SimpleCommentedConfig:{}. 
+[17:22:16] [Server thread/WARN]: Incorrect key mob-scaling-config.dungeon_mob_health_scale was corrected from null to its default, 1.0. 
+[17:22:16] [Server thread/WARN]: Incorrect key mob-scaling-config.dungeon_mob_attack_scale was corrected from null to its default, 1.0. 
+[17:22:16] [Server thread/WARN]: Incorrect key pvp-settings was corrected from null to its default, SimpleCommentedConfig:{}. 
+[17:22:16] [Server thread/WARN]: Incorrect key pvp-settings.toggle_pvp was corrected from null to its default, false. 
+[17:22:16] [Server thread/INFO]: Async Locator -> Starting locating executor service with thread pool size of 1
+[17:22:17] [Server thread/INFO]: Starting minecraft server version 1.20.1
+[17:22:17] [Server thread/INFO]: Loading properties
+[17:22:17] [Server thread/INFO]: Default game type: SURVIVAL
+[17:22:17] [Server thread/INFO]: Generating keypair
+[17:22:17] [Server thread/INFO]: Starting Minecraft server on *:25565
+[17:22:17] [Server thread/INFO]: Using default channel type
+[17:22:17] [Server thread/INFO]: Preparing level "world"
+[17:22:17] [Server thread/INFO]: [Surveyor] Loading data for minecraft:overworld
+[17:22:17] [Server thread/INFO]: [Surveyor] Finished loading data for minecraft:overworld
+[17:22:17] [Server thread/WARN]: Method overwrite conflict for removeIf in modernfix-common.mixins.json:bugfix.paper_chunk_patches.SortedArraySetMixin from mod modernfix, previously written by me.jellysquid.mods.lithium.mixin.world.chunk_tickets.SortedArraySetMixin. Skipping method.
+[17:22:20] [Worker-Main-1/INFO]: Instantiating Mojang DFU
+[17:22:20] [Worker-Main-10/WARN]: Unable to read property: type with value: single for blockstate: {Name:"meadow:bench",Properties:{facing:"west",type:"single",waterlogged:"false"}}
+[17:22:20] [Worker-Main-10/WARN]: Unable to read property: type with value: single for blockstate: {Name:"meadow:bench",Properties:{facing:"south",type:"single",waterlogged:"false"}}
+[17:22:25] [Server thread/INFO]: [Surveyor] Loading data for voidz:void
+[17:22:25] [Server thread/INFO]: [Surveyor] Finished loading data for voidz:void
+[17:22:25] [Server thread/INFO]: [Surveyor] Loading data for minecraft:the_end
+[17:22:25] [Server thread/INFO]: [Surveyor] Finished loading data for minecraft:the_end
+[17:22:25] [Server thread/INFO]: [Surveyor] Loading data for minecraft:the_nether
+[17:22:25] [Server thread/INFO]: [Surveyor] Finished loading data for minecraft:the_nether
+[17:22:25] [Server thread/INFO]: [Surveyor] Loading data for dungeonz:dungeon
+[17:22:25] [Server thread/INFO]: [Surveyor] Finished loading data for dungeonz:dungeon
+[17:22:25] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[17:22:25] [Worker-Main-11/INFO]: Preparing spawn area: 0%
+[17:22:25] [Worker-Main-7/INFO]: Preparing spawn area: 0%
+[17:22:26] [Worker-Main-6/INFO]: Preparing spawn area: 0%
+[17:22:26] [Worker-Main-11/INFO]: Preparing spawn area: 1%
+[17:22:27] [Worker-Main-6/INFO]: Preparing spawn area: 2%
+[17:22:27] [Worker-Main-9/INFO]: Preparing spawn area: 2%
+[17:22:28] [Worker-Main-9/INFO]: Preparing spawn area: 4%
+[17:22:28] [Worker-Main-9/INFO]: Preparing spawn area: 5%
+[17:22:29] [Worker-Main-4/INFO]: Preparing spawn area: 6%
+[17:22:29] [Worker-Main-2/INFO]: Preparing spawn area: 8%
+[17:22:30] [Worker-Main-10/INFO]: Preparing spawn area: 9%
+[17:22:30] [Worker-Main-5/INFO]: Preparing spawn area: 11%
+[17:22:31] [Worker-Main-3/INFO]: Preparing spawn area: 13%
+[17:22:31] [Worker-Main-10/INFO]: Preparing spawn area: 15%
+[17:22:32] [Worker-Main-5/INFO]: Preparing spawn area: 16%
+[17:22:32] [Worker-Main-8/INFO]: Preparing spawn area: 16%
+[17:22:33] [Worker-Main-1/INFO]: Preparing spawn area: 17%
+[17:22:33] [Worker-Main-7/INFO]: Preparing spawn area: 19%
+[17:22:34] [Worker-Main-1/INFO]: Preparing spawn area: 21%
+[17:22:34] [Worker-Main-10/INFO]: Preparing spawn area: 22%
+[17:22:35] [Worker-Main-7/INFO]: Preparing spawn area: 24%
+[17:22:35] [Worker-Main-5/INFO]: Preparing spawn area: 27%
+[17:22:36] [Worker-Main-3/INFO]: Preparing spawn area: 29%
+[17:22:36] [Worker-Main-11/INFO]: Preparing spawn area: 31%
+[17:22:37] [Worker-Main-6/INFO]: Preparing spawn area: 33%
+[17:22:37] [Worker-Main-4/INFO]: Preparing spawn area: 35%
+[17:22:38] [Worker-Main-5/INFO]: Preparing spawn area: 37%
+[17:22:38] [Worker-Main-2/INFO]: Preparing spawn area: 39%
+[17:22:39] [Worker-Main-5/INFO]: Preparing spawn area: 40%
+[17:22:39] [Worker-Main-8/INFO]: Preparing spawn area: 42%
+[17:22:40] [Worker-Main-10/INFO]: Preparing spawn area: 44%
+[17:22:40] [Worker-Main-4/INFO]: Preparing spawn area: 46%
+[17:22:41] [Worker-Main-11/INFO]: Preparing spawn area: 48%
+[17:22:41] [Worker-Main-5/WARN]: Empty height range: [25 absolute--8 absolute]
+[17:22:41] [Worker-Main-6/INFO]: Preparing spawn area: 50%
+[17:22:42] [Worker-Main-11/INFO]: Preparing spawn area: 52%
+[17:22:42] [Worker-Main-2/INFO]: Preparing spawn area: 54%
+[17:22:43] [Worker-Main-4/INFO]: Preparing spawn area: 56%
+[17:22:43] [Worker-Main-6/INFO]: Preparing spawn area: 57%
+[17:22:44] [Worker-Main-1/INFO]: Preparing spawn area: 60%
+[17:22:44] [Worker-Main-4/INFO]: Preparing spawn area: 62%
+[17:22:45] [Worker-Main-10/INFO]: Preparing spawn area: 65%
+[17:22:45] [Worker-Main-9/INFO]: Preparing spawn area: 68%
+[17:22:46] [Worker-Main-10/INFO]: Preparing spawn area: 68%
+[17:22:46] [Worker-Main-3/INFO]: Preparing spawn area: 70%
+[17:22:47] [Worker-Main-6/INFO]: Preparing spawn area: 72%
+[17:22:47] [Worker-Main-1/INFO]: Preparing spawn area: 75%
+[17:22:48] [Worker-Main-9/INFO]: Preparing spawn area: 77%
+[17:22:48] [Worker-Main-9/INFO]: Preparing spawn area: 80%
+[17:22:49] [Worker-Main-6/INFO]: Preparing spawn area: 83%
+[17:22:49] [Worker-Main-6/INFO]: Preparing spawn area: 83%
+[17:22:50] [Worker-Main-6/INFO]: Preparing spawn area: 84%
+[17:22:50] [Worker-Main-6/INFO]: Preparing spawn area: 85%
+[17:22:51] [Worker-Main-5/INFO]: Preparing spawn area: 88%
+[17:22:51] [Worker-Main-11/INFO]: Preparing spawn area: 90%
+[17:22:52] [Worker-Main-1/INFO]: Preparing spawn area: 93%
+[17:22:52] [Worker-Main-2/INFO]: Preparing spawn area: 96%
+[17:22:53] [Worker-Main-8/INFO]: Preparing spawn area: 98%
+[17:22:53] [Server thread/INFO]: Time elapsed: 28103 ms
+[17:22:53] [Server thread/INFO]: Done (36.085s)! For help, type "help"
+[17:22:53] [Server thread/WARN]: Dedicated server took 56.806 seconds to load
+[17:22:53] [Server thread/INFO]: Encoded Weapon Attribute registry size (with package overhead): 62779 bytes (in 7 string chunks with the size of 10000)
+[17:22:53] [Server thread/INFO]: [STDOUT]: PREPARING FOR RELOAD
+[17:23:20] [Server thread/INFO]: Stopping the server
+[17:23:20] [Server thread/INFO]: Async Locator -> Shutting down locating executor service
+[17:23:20] [Server thread/INFO]: Stopping server
+[17:23:20] [Server thread/INFO]: Saving players
+[17:23:20] [Server thread/INFO]: Saving worlds
+[17:23:20] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[17:24:15] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/voidz:void
+[17:24:15] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[17:24:15] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[17:24:15] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/dungeonz:dungeon
+[17:24:15] [Server thread/INFO]: [Surveyor] Saving server data...
+[17:24:15] [Server thread/INFO]: [Surveyor] Finished saving data for minecraft:overworld | cleaned 4 terrain regions, 2 structure regions, 0 landmarks
+[17:24:15] [Server thread/INFO]: [Surveyor] Finished saving server data.
+[17:24:15] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[17:24:15] [Server thread/INFO]: ThreadedAnvilChunkStorage (void): All chunks are saved
+[17:24:15] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[17:24:15] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[17:24:15] [Server thread/INFO]: ThreadedAnvilChunkStorage (dungeon): All chunks are saved
+[17:24:15] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
